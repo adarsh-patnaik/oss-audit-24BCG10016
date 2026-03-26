@@ -60,7 +60,7 @@ chmod +x *.sh
 ## 🧩 Project Structure
 
 ```bash
-oss-audit-24BCY10127/
+oss-audit-24BCG10016/
 │
 ├── main.sh
 ├── utils.sh
